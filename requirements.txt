@@ -1,0 +1,6 @@
+# Rules engine (imported as `chess`; formerly published as "python-chess")
+chess>=1.10
+# Graphical interface
+pygame>=2.5
+# Tests
+pytest>=8.0
